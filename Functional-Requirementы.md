@@ -1,4 +1,4 @@
-# Functional Requirements for 2048 Game
+# Functional Requirements 
 
 ## Main Functional Requirements
 
