@@ -1,13 +1,13 @@
-# 2048 Game - Документация проекта
+# 2048 Game - Project Documentation
 
-Добро пожаловать в документацию проекта 2048 Game для Android. Это мобильное приложение представляет собой реализацию классической игры-головоломки 2048 с дополнительными функциями.
+Welcome to the project documentation for the 2048 Game for Android. This mobile application is an implementation of the classic 2048 puzzle game with additional features.
 
-## Содержание
-- [Функциональные требования](Функциональные-требования)
-- [Диаграмма файлов приложения](Диаграмма-файлов-приложения)
-- [Дополнительная спецификация](Дополнительная-спецификация)
-- [Схема базы данных](Схема-базы-данных)
-- [Презентация проекта](Презентация-проекта)
+## Table of Contents
+- [Functional Requirements](Functional-Requirements)
+- [Application File Diagram](Application-File-Diagram)
+- [Additional Specification](Additional-Specification)
+- [Database Schema](Database-Schema)
+- [Project Presentation](Project-Presentation)
 
-## Краткое описание
-2048 Game - это мобильное приложение для Android, представляющее собой классическую головоломку 2048. Игра предлагает пользователям объединять одинаковые числа на сетке 4x4, чтобы получить плитку со значением 2048. Приложение включает в себя таблицу рекордов, интеграцию с внешним API и полностью реализованную логику игры.
+## Brief Description
+2048 Game is a mobile application for Android that represents the classic 2048 puzzle game. The game offers users the opportunity to combine identical numbers on a 4x4 grid to achieve a tile with the value of 2048. The application includes a leaderboard, integration with an external API, and a fully implemented game logic.
