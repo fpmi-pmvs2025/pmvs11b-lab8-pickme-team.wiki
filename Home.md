@@ -1,13 +1,42 @@
 # 2048 Game - Project Documentation
+## About
 
-Welcome to the project documentation for the 2048 Game for Android. This mobile application is an implementation of the classic 2048 puzzle game with additional features.
+The **2048 Game** app allows users to enjoy the popular sliding puzzle game on their Android devices. With intuitive controls and a sleek interface, players can immerse themselves in the challenge of reaching the elusive 2048 tile.
+
+## Main Features
+
+- **Game Interface**: 
+  - A 4x4 grid where players slide tiles to combine numbers and reach the 2048 tile.
+  - Intuitive swipe controls and on-screen directional buttons for easy gameplay.
+
+- **Score Tracking**:
+  - Real-time score updates as tiles merge.
+  - Bonus and penalty points based on random numbers fetched from an external API.
+
+- **Records System**:
+  - Stores the top 10 high scores locally using SQLite.
+  - Displays a leaderboard with scores and achievement dates.
+
+- **API Integration**:
+  - Fetches a random number from an external API at the start of each game.
+  - Adjusts the player's score based on the fetched number.
+
+- **Performance and Reliability**:
+  - Asynchronous data loading and API requests to ensure a smooth user experience.
+  - Error handling and crash recovery to maintain data integrity and user progress.
+
+- **User Experience**:
+  - A user-friendly interface with clear navigation and responsive controls.
+  - Localization support for multiple languages.
 
 ## Table of Contents
-- [Functional Requirements](Functional-Requirements)
-- [Application File Diagram](Application-File-Diagram)
-- [Additional Specification](Additional-Specification)
-- [Database Schema](Database-Schema)
-- [Project Presentation](Project-Presentation)
+- [Functional Requirements](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/wiki/Functional-Requirements)
+- [Application File Diagram](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/wiki/Application-structure)
+- [Additional Specification](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/wiki/Additional-specification)
+- [Database Schema](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/wiki/Database-scheme)
+- [Project Presentation](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/wiki/Project-presentation)
 
-## Brief Description
-2048 Game is a mobile application for Android that represents the classic 2048 puzzle game. The game offers users the opportunity to combine identical numbers on a 4x4 grid to achieve a tile with the value of 2048. The application includes a leaderboard, integration with an external API, and a fully implemented game logic.
+## Contributors
+* [Demid Moshkovich](https://github.com/IronGunYT)
+* [Yulia Kanoplich](https://github.com/Juliet165)
+* [Victoria Samsonova](https://github.com/victoriaSamsonovaaa)
