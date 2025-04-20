@@ -1,5 +1,3 @@
-# Functional Requirements 
-
 ## Main Functional Requirements
 
 ### Application Navigation
@@ -141,55 +139,4 @@ _Acceptance Criteria:_
 7. The user views the records table.
 8. The user presses the "Back" button to return to the main screen.
 
-## Use Case Diagram (what needs to be visualized)
-
-For the Use Case diagram, the following elements need to be visualized:
-
-### Actors:
-- Player (main actor)
-- Record System (secondary actor)
-- External API (secondary actor)
-
-### Main Use Cases:
-- Start a New Game
-- Make a Move (with variants: up, down, left, right)
-- View Records Table
-- End the Game
-- Save Result
-- Get Random Number from API
-- Exit the Application
-
-### Relationships between Use Cases:
-- Inclusion (include): for example, "Start a New Game" includes "Get Random Number from API"
-- Extension (extend): for example, "End the Game" may extend to "Save Result" if the score is in the top 10
-
-### System Boundaries:
-- Clearly define the boundaries of the application, separating it from external systems (API)
-
-### Interaction Flows:
-- Arrows showing the direction of action initiation (from actor to use case or vice versa)
-Для диаграммы Use Case необходимо визуализировать следующие элементы:
-
-Актеры:
-Игрок (основной актер)
-Система рекордов (вторичный актер)
-Внешний API (вторичный актер)
-
-Основные прецеденты (Use Cases):
-Начать новую игру
-Выполнить ход (с вариантами: вверх, вниз, влево, вправо)
-Просмотреть таблицу рекордов
-Завершить игру
-Сохранить результат
-Получить случайное число из API
-Выйти из приложения
-
-Отношения между прецедентами:
-Включение (include): например, "Начать новую игру" включает "Получить случайное число из API"
-Расширение (extend): например, "Завершить игру" может расширяться до "Сохранить результат", если счет входит в топ-10
-
-Границы системы:
-Четко обозначить границы приложения, отделяющие его от внешних систем (API)
-
-Потоки взаимодействия:
-Стрелки, показывающие направление инициации действия (от актера к прецеденту или наоборот)
+## Use Case Diagram
