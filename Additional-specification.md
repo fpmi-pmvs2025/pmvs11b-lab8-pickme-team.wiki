@@ -1,4 +1,4 @@
-# Additional Specification
+# Non-functional requirements
 
 ## 1. Constraints
 - **Platform Compatibility**: The application must support Android devices running API level 21 (Lollipop) and above.
