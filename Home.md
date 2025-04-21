@@ -36,6 +36,16 @@ The **2048 Game** app allows users to enjoy the popular sliding puzzle game on t
 - [Database Schema](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/wiki/Database-scheme)
 - [Project Presentation](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/wiki/Project-presentation)
 
+## User Intefrace
+
+<img src="https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/blob/main/docs/pics/start.jpg" alt="start" width="20%" />
+<img src="https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/blob/main/docs/pics/game2.jpg" alt="game example" width="20%" />
+<img src="https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/blob/main/docs/pics/game1.jpg" alt="game example 2" width="20%" />
+<img src="https://github.com/fpmi-pmvs2025/pmvs11b-lab8-pickme-team/blob/main/docs/pics/records.jpg" alt="records table" width="20%" />
+
+## GitHub Pages
+[Quick Link](https://fpmi-pmvs2025.github.io/pmvs11b-lab8-pickme-team/)
+
 ## Contributors
 * [Demid Moshkovich](https://github.com/IronGunYT)
 * [Yulia Kanoplich](https://github.com/Juliet165)
